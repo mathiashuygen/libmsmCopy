@@ -341,6 +341,9 @@ void libsmctrl_set_stream_mask_ext(void* stream, uint128_t mask) {
 	case 13010:
 		hw_mask_v2 = (void*)(stream_struct_base + CU_13_0_MASK_OFF);
 		break;
+	case 13020:
+		hw_mask_v2 = (void*)(stream_struct_base + CU_13_0_MASK_OFF);
+		break;
 #elif __aarch64__
 	case 9000: {
 		// Jetson TX2 offset is slightly different on CUDA 9.0.
